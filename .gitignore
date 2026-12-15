@@ -46,3 +46,9 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Arquivo para variáveis locais/segredos que não devem ser enviados ao Git.
+.env
+
+# Pasta de configuração local do Firebase CLI.
+.firebase/
